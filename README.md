@@ -226,3 +226,6 @@ MIT License - see LICENSE file
 - Deployment help: See `README_FIREBASE.md`
 - Quick start: See `QUICKSTART_DEPLOY.md`
 - Backend docs: See `backend/README.md`
+
+## Output
+![alt text](4.jpg) ![alt text](5.jpg) ![alt text](1.jpg) ![alt text](2.jpg) ![alt text](3.jpg)
